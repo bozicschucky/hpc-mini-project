@@ -1,0 +1,93 @@
+experiment   impl            n        median time
+ordered_map  rb_object         1000       2.953 ms
+ordered_map  rb_array          1000       2.643 ms
+ordered_map  sorted_array      1000       0.314 ms
+ordered_map  hash_set          1000       0.089 ms
+ordered_map  rb_object         4000       4.370 ms
+ordered_map  rb_array          4000      11.432 ms
+ordered_map  sorted_array      4000       1.953 ms
+ordered_map  hash_set          4000       0.364 ms
+ordered_map  rb_object        16000      20.048 ms
+ordered_map  rb_array         16000      48.945 ms
+ordered_map  sorted_array     16000      18.992 ms
+ordered_map  hash_set         16000       1.521 ms
+ordered_map  rb_object        32000      43.990 ms
+ordered_map  rb_array         32000     121.745 ms
+ordered_map  sorted_array     32000      78.710 ms
+ordered_map  hash_set         32000       4.749 ms
+dp_rod       naive                4       0.003 ms
+dp_rod       memo_dict            4       0.004 ms
+dp_rod       tabulated            4       0.002 ms
+dp_rod       naive                6       0.012 ms
+dp_rod       memo_dict            6       0.006 ms
+dp_rod       tabulated            6       0.003 ms
+dp_rod       naive                8       0.040 ms
+dp_rod       memo_dict            8       0.008 ms
+dp_rod       tabulated            8       0.004 ms
+dp_rod       naive               10       0.158 ms
+dp_rod       memo_dict           10       0.011 ms
+dp_rod       tabulated           10       0.004 ms
+dp_rod       naive               12       0.611 ms
+dp_rod       memo_dict           12       0.015 ms
+dp_rod       tabulated           12       0.006 ms
+dp_rod       naive               14       2.329 ms
+dp_rod       memo_dict           14       0.017 ms
+dp_rod       tabulated           14       0.006 ms
+dp_rod       naive               16       8.791 ms
+dp_rod       memo_dict           16       0.022 ms
+dp_rod       tabulated           16       0.008 ms
+dp_rod       naive               18      35.883 ms
+dp_rod       memo_dict           18       0.027 ms
+dp_rod       tabulated           18       0.010 ms
+dp_rod       memo_dict          250       5.814 ms
+dp_rod       tabulated          250       1.606 ms
+dp_rod       tabulated          500       6.971 ms
+dp_rod       tabulated         1000      33.634 ms
+dp_rod       tabulated         2000     162.802 ms
+dp_rod       tabulated         4000     690.279 ms
+dp_lcs       naive                6       0.045 ms
+dp_lcs       memo_dict            6       0.017 ms
+dp_lcs       tabulated            6       0.008 ms
+dp_lcs       rolling_rows         6       0.007 ms
+dp_lcs       naive                8       0.868 ms
+dp_lcs       memo_dict            8       0.030 ms
+dp_lcs       tabulated            8       0.015 ms
+dp_lcs       rolling_rows         8       0.011 ms
+dp_lcs       naive               10       2.021 ms
+dp_lcs       memo_dict           10       0.044 ms
+dp_lcs       tabulated           10       0.020 ms
+dp_lcs       rolling_rows        10       0.018 ms
+dp_lcs       naive               12       6.022 ms
+dp_lcs       memo_dict           12       0.041 ms
+dp_lcs       tabulated           12       0.025 ms
+dp_lcs       rolling_rows        12       0.022 ms
+dp_lcs       naive               14     138.804 ms
+dp_lcs       memo_dict           14       0.078 ms
+dp_lcs       tabulated           14       0.031 ms
+dp_lcs       rolling_rows        14       0.029 ms
+dp_lcs       memo_dict          128       7.740 ms
+dp_lcs       tabulated          128       2.259 ms
+dp_lcs       rolling_rows       128       2.229 ms
+dp_lcs       memo_dict          256      31.690 ms
+dp_lcs       tabulated          256      12.493 ms
+dp_lcs       rolling_rows       256       9.428 ms
+dp_lcs       tabulated          512      43.327 ms
+dp_lcs       rolling_rows       512      42.301 ms
+dp_lcs       tabulated         1024     183.926 ms
+dp_lcs       rolling_rows      1024     192.434 ms
+lcs_memory   tabulated          128       2.387 ms
+lcs_memory   rolling_rows       128       2.453 ms
+lcs_memory   tabulated          512      47.705 ms
+lcs_memory   rolling_rows       512      39.291 ms
+lcs_memory   tabulated         1024     185.386 ms
+lcs_memory   rolling_rows      1024     204.933 ms
+lcs_memory   tabulated         2048     767.243 ms
+lcs_memory   rolling_rows      2048     758.398 ms
+
+machine: Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz (12 CPUs), Python 3.12.14
+hardware counters: on
+figure: /home/chucky/Desktop/School/Cumberlands/MSCS532/WEEKS_13_14/mini_project/results/figures/fig1_ordered_map_lookup.png
+figure: /home/chucky/Desktop/School/Cumberlands/MSCS532/WEEKS_13_14/mini_project/results/figures/fig2_ordered_map_memory.png
+figure: /home/chucky/Desktop/School/Cumberlands/MSCS532/WEEKS_13_14/mini_project/results/figures/fig3_rod_cutting.png
+figure: /home/chucky/Desktop/School/Cumberlands/MSCS532/WEEKS_13_14/mini_project/results/figures/fig4_lcs_memory.png
+figure: /home/chucky/Desktop/School/Cumberlands/MSCS532/WEEKS_13_14/mini_project/results/figures/fig5_study_taxonomy.png
